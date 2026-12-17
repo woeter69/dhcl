@@ -1,1 +1,1 @@
-# A Hopes and Dreams DHCP Client
+# Hopes with a lil bit of dreaming
